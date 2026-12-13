@@ -1,62 +1,57 @@
+<h1 align="center">Emmanuel Muhindo</h1>
 
+<p align="center">
+  <strong>Full-Stack Software Engineer</strong><br>
+  I design web interfaces and build the APIs and data models behind them.
+</p>
 
-<div align="center">
-
-📦 package.json dependencies
-<table> <tr> <td align="center"><img src="https://skillicons.dev/icons?i=react" width="48" /><br>React</td> <td align="center"><img src="https://skillicons.dev/icons?i=nextjs" width="48" /><br>Next.js</td> <td align="center"><img src="https://skillicons.dev/icons?i=ts" width="48" /><br>TypeScript</td> <td align="center"><img src="https://skillicons.dev/icons?i=tailwind" width="48" /><br>Tailwind</td> <td align="center"><img src="https://skillicons.dev/icons?i=redux" width="48" /><br>Redux</td> <td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="48" /><br>Node</td> <td align="center"><img src="https://skillicons.dev/icons?i=python" width="48" /><br>Python</td> <td align="center"><img src="https://skillicons.dev/icons?i=aws" width="48" /><br>AWS</td> </tr> <tr> <td align="center"><img src="https://skillicons.dev/icons?i=docker" width="48" /><br>Docker</td> <td align="center"><img src="https://skillicons.dev/icons?i=postgres" width="48" /><br>Postgres</td>  <td align="center"><img src="https://skillicons.dev/icons?i=redis" width="48" /><br>Redis</td> <td align="center"><img src="https://skillicons.dev/icons?i=figma" width="48" /><br>Figma</td> <td align="center"><img src="https://skillicons.dev/icons?i=git" width="48" /><br>Git</td> <td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="48" /><br>Editor</td> </tr> </table>
-
-</div>
-
-
----
-
-### 📂 Project Structure (Skills & Potential)
-
-<details open>
-<summary><b>Show Skills Tree</b> (Click to expand)</summary>
-<br>
-
-```bash
-skills/
-├── frontend/
-│   ├── React.tsx              # 3+ years of UI/UX engineering
-│   ├── Next.js14.tsx          # Server Actions, App Router mastery
-│   ├── Tailwind.css           # Modern design systems & responsive layouts
-├── backend/
-│   ├── Node.js                # Scalable APIs & microservices
-│   ├── Python.py              # Data pipelines & analytics
-│   └── Databases/             # Persistence layer expertise
-│       ├── PostgreSQL.sql
-│       └── MongoDB.json
-├── devops/
-│   ├── AWS.tf                 # Cloud infrastructure & IaC
-│   ├── Dockerfile             # Containerization & deployments
-│   └── CI_CD.yml              # Automated pipelines & testing
-├── design/
-│   ├── Figma.fig              # Wireframes & prototyping
-│   └── UX_Research.md         # Human-centered design thinking
-└── future/
-    ├── Rust.rs                # Systems programming exploration
-    ├── AI_Agents.llm          # Experimenting with LLM fine-tuning
-    └── System_Design.arch     # Scaling architectures for tomorrow
-
-```
-
-
-<div align="center">
-
-
-
-</div>
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=figma,html,css,js,ts,react,nextjs,tailwind,redux,vscode,flutter,dart,androidstudio,php,cs,cpp,nodejs,py,django,npm,postgres,mongodb,redis,aws,docker,git,github,githubactions,bash,md,dotnet,laravel,mysql,sqlite,firebase,postman,vite,jest,linux,nginx&amp;perline=10"
+    alt="Figma, HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Redux, VS Code, Flutter, Dart, Android Studio, PHP, C#, C++, Node.js, Python, Django, npm, PostgreSQL, MongoDB, Redis, AWS, Docker, Git, GitHub, GitHub Actions, Bash, Markdown, .NET, Laravel, MySQL, SQLite, Firebase, Postman, Vite, Jest, Linux, and Nginx"
+    width="520"
+  />
+</p>
 
 ---
 
-<i>"In a world of algorithms, be the one who writes poetry."</i> </div>
+## Design & Engineering
 
-
-
-
-
-
-
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Interface Design</h3>
+      <ul>
+        <li>Design dashboards, data tables, and multi-step forms in Figma, with layouts for desktop and mobile.</li>
+        <li>Prototype how users search, filter, edit, and recover from errors before building the screens.</li>
+      </ul>
+      <p><code>Figma</code> <code>Interactive Prototypes</code> <code>Design Systems</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Frontend Engineering</h3>
+      <ul>
+        <li>Build reusable React components for sortable tables, searchable lists, validated forms, and dialogs.</li>
+        <li>Connect screens to APIs and handle loading, empty results, failed requests, and retries.</li>
+      </ul>
+      <p><code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Backend Engineering</h3>
+      <ul>
+        <li>Build REST endpoints that validate requests, enforce permissions, and return paginated results.</li>
+        <li>Model relationships in PostgreSQL and use migrations to evolve the schema as requirements change.</li>
+      </ul>
+      <p><code>Django</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Redis</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Build &amp; Deployment</h3>
+      <ul>
+        <li>Package applications and their dependencies in Docker so teammates can run the same setup locally.</li>
+        <li>Configure CI workflows to run linting, tests, and build checks before changes are merged.</li>
+      </ul>
+      <p><code>Docker</code> <code>GitHub Actions</code> <code>AWS</code> <code>Linux</code></p>
+    </td>
+  </tr>
+</table>
